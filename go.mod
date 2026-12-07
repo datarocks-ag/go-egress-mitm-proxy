@@ -3,7 +3,7 @@ module go-egress-proxy
 go 1.27.0
 
 require (
-	github.com/elazarl/goproxy v1.9.4
+	github.com/elazarl/goproxy v1.9.5
 	github.com/prometheus/client_golang v1.25.0
 	github.com/testcontainers/testcontainers-go v0.45.0
 	gopkg.in/yaml.v3 v3.0.1
